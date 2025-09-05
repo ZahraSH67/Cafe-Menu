@@ -1,0 +1,89 @@
+body{
+    background-image:url(https://cdn.freecodecamp.org/curriculum/css-cafe/beans.jpg);
+    font-family: sans-serif;
+    padding: 20px;
+}
+h1, h2, p{
+    text-align: center;
+}
+h1, h2{
+    font-family: Impact, serif;
+}
+h1{
+    font-size: 40px;
+    margin-top: 0;
+    margin-bottom: 15px;
+}
+h2{
+    font-size: 30px;
+}
+.established{
+    font-style: italic;
+}
+hr{
+    height: 2px;
+    background-color: brown;
+    border-color: brown;
+}
+
+.menu{
+    width: 80%;
+    background-color: burlywood;
+    margin-left: auto;
+    margin-right: auto;
+    padding: 20px;
+
+/* The current width of the menu will always take up 80% of the body element's width.
+ On a very wide screen, the coffee and dessert appear far apart from their prices.
+Add a max-width property to the menu class with a value of 500px to prevent it 
+from growing too wide. */
+    max-width: 500px;
+
+}
+
+/* We joined both p tags together by using a space so that we 
+could create better settings for these two elements together
+ by giving them width:50%. */
+.flavor, .dessert{
+    text-align: left;
+    width: 75%;
+}
+.price{
+    text-align: right;
+    width: 25%;
+}
+
+.item p{
+    display: inline-block;
+     margin-top: 5px;
+    margin-bottom: 5px;
+    font-size: 18px;
+}
+.bottom-line{
+    margin-top: 25px;
+}
+img{
+    display: block;
+    margin-left: auto;
+    margin-right: auto;
+}
+
+/* FOOTER */
+footer{
+    font-size: 14px;
+}
+a{
+    color: black;
+}
+a:visited{
+    color: black
+}
+a:hover{
+    color: brown;
+}
+a:active{
+    color: brown;
+}
+.address{
+    margin-bottom: 5px;
+}
